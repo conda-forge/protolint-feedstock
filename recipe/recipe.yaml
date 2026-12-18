@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.59.1"
+  version: "0.60.0"
 
 package:
   name: protolint
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/yoheimuta/protolint/archive/v${{ version }}.tar.gz
-  sha256: dc8c48dc380f8ee362b7855c5677cc076995bcaf8633bf2b731add0f6052c0ff
+  sha256: 2bac32cf2569b4f411f0525d5acf3d7c2b629aab81850ca28a297c9337fca59a
 
 build:
   number: 0
